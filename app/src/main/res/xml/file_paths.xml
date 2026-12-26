@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <cache-path name="apk_work" path="apk_adv_work/" />
+    <cache-path name="apk_exports" path="apk_adv_exports/" />
+    <files-path name="processed_apks" path="processed_apks/" />
+</paths>

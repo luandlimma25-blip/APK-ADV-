@@ -1,0 +1,6 @@
+{
+  "name": "APK ADV",
+  "description": "Gerenciador avançado de análise, verificação, comparação e assinatura de arquivos APK com suporte a esquemas v1–v4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

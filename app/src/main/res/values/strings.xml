@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">APK ADV</string>
+    <string name="app_subtitle">Gerenciador de Assinaturas APK</string>
+    <string name="nav_dashboard">Painel</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_sign">Assinar</string>
+    <string name="nav_tools">Ferramentas</string>
+    <string name="cd_app_logo">Logotipo do APK ADV</string>
+    <string name="cd_back">Voltar</string>
+    <string name="cd_copy_fingerprint">Copiar fingerprint</string>
+    <string name="cd_search">Pesquisar</string>
+    <string name="cd_clear_search">Limpar pesquisa</string>
+    <string name="cd_refresh">Atualizar</string>
+    <string name="cd_delete">Excluir</string>
+    <string name="cd_export">Exportar</string>
+    <string name="cd_share">Compartilhar</string>
+    <string name="cd_install">Abrir instalador Android</string>
+    <string name="cd_settings">Configurações</string>
+    <string name="cd_diagnostics">Diagnóstico Técnico</string>
+    <string name="cd_toggle_password">Alternar visibilidade da senha</string>
+</resources>
